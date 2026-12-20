@@ -6,7 +6,7 @@ Tələbə ID: M2026200803
 
 DBMS: PostgreSQL
 
-#Layihə haqqında
+# Layihə haqqında
 
 Universitetdə tələbələrin kurslara qeydiyyatı məlumatının normallaşdırılması və relyasiyalı verilənlər bazasının qurulması.
 
