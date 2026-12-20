@@ -1,0 +1,1 @@
+-- Schema for course registration database
